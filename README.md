@@ -15,6 +15,9 @@ Symbols, footprints and 3D models for the common PCM5102A (I2S DAC) and PCM1808 
 ## Read this before ordering a board
 - Pad positions were taken from photos and a hand-made 3D model, not from a manufacturer drawing. **Measure your own module** and compare it with the footprint. In particular the PCM5102A pin 1 to pin 2 gap may be about 3.4 mm on real boards, while the footprint uses 2.54 mm.
 - Boards differ between sellers. The PCM5102A has solder-bridge pads on the back (numbered 1-4; bridge 4 sets XSMT high). They are not modelled.
+- Use continuity test to find the middle pad on the solder bridge sets  that it is connected to... Not all boards use the same number to indicate it, usualy 3 or 4,this one bridges to H and the other 3 to L... SCK HAS TO connect to power ground next to Vin or you will have smears and stutters in the sound due to incorrect clock setup.
+
+
 - On the PCM1808 module the two 3V3 pins (8 and 15) are one net.
 - Not yet tested in a fabricated board. Feedback and corrections are welcome via issues.
 
